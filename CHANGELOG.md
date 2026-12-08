@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of isc_kea.
 
+## [1.9.8](https://github.com/sous-chefs/isc_kea/compare/v1.9.7...v1.9.8) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([502256a](https://github.com/sous-chefs/isc_kea/commit/502256af1a3e63f83e241ab196f25b7d3ce4b811))
+
 ## [1.9.7](https://github.com/sous-chefs/isc_kea/compare/v1.9.6...v1.9.7) (2026-04-15)
 
 
